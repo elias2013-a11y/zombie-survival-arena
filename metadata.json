@@ -1,0 +1,6 @@
+{
+  "name": "ZOMBIE SURVIVAL ARENA",
+  "description": "Düsterer 2D-Top-Down-Zombie-Shooter im Militär-Horror-Stil mit Taschenlampen-Lichtkegel, Wellen-System, Punkte-Shop, Mystery Box und synthetischen Soundeffekten.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
